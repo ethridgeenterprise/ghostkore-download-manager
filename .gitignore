@@ -1,0 +1,11 @@
+/target
+
+/target/
+/dist/
+/release-work/
+/test-downloads/
+*.backup-*
+*.bak
+*.part
+*.part.json
+*.part.lock
